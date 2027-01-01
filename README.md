@@ -18,3 +18,21 @@ Download manager.
 App store for discovering and installing open-source apps from GitHub / Codeberg / Forgejo releases.
 - Repository: https://github.com/komi-store/komi-store
 - **Download (Releases): https://github.com/komi-store/komi-store/releases**
+
+
+## 成人开源软件
+
+### HGhub
+- **下载（Releases）：https://github.com/Minireel/HGhub/releases**
+
+### HGhub 75 站源
+- 仓库：https://github.com/davncl-star/hghub-hongguo-plugins
+
+### HentaiPark
+- 仓库：https://github.com/twobirdsfly/Hentai-Park
+
+### PH-Explorer
+- 仓库：https://github.com/Ultron20U/PH-Explorer/
+
+### Porn_Fetch
+- 仓库：https://github.com/EchterAlsFake/Porn_Fetch
