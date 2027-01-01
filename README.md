@@ -97,3 +97,52 @@ App store for discovering and installing open-source apps from GitHub / Codeberg
 用途：成人场景聚合应用，聚合多个来源的真人成人场景内容集中浏览，方便在一个地方发现和观看不同来源的真人视频，省去逐个站点查找的麻烦。
 - **下载（Releases）：https://git.goon-foss.org/goon-foss/goon/releases**
 - Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
+### Local Dream
+用途：手机本地运行Stable Diffusion生成真人图片，骁龙芯片加速，下载无过滤版模型后可离线出图。
+- **下载（Releases）：https://github.com/xororz/local-dream/releases**
+- Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
+
+### Nightmare
+用途：手机本地生成图片和短视频，支持多种大模型与LoRA，骁龙芯片离线运行，适合自己制作成人内容。
+- **下载（Releases）：https://github.com/AbrahamPaulJ/nightmare-mobile/releases**
+- Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
+
+### SubNova
+用途：日语视频实时悬浮中文字幕，本地离线识别翻译，也能给本地视频压制双语硬字幕，适合看日本真人视频。
+- **下载（Releases）：https://github.com/12378712778/SubNova-Android/releases**
+- Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
+
+### LiveSub
+用途：实时内录悬浮字幕翻译工具，离线识别日语英语等语音，边看真人视频边显示中文字幕，无需联网。
+- **下载（项目页）：https://github.com/MagNorns/LiveSub**
+- Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
+
+### ScreenTranslator
+用途：屏幕与视频实时翻译工具，识别播放声音生成双语悬浮字幕，也能翻译画面文字，适合看日语真人视频。
+- **下载（项目页）：https://github.com/ciddwd/overlay-translator**
+- Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
+
+### AI Subtitle Mini
+用途：本地AI字幕制作工具，语音转字幕并离线翻译，还能编辑时间轴和压制字幕，适合给真人视频配中文。
+- **下载（Releases）：https://github.com/margacis2/AI_Subtitle_mini/releases**
+- Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
+
+### VidSave
+用途：网页视频嗅探下载工具，支持M3U8转MP4和断点续传，还有加密私密保险箱，适合保存真人视频。
+- **下载（项目页）：https://github.com/12378712778/VidSave**
+- Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
+
+### Seal
+用途：基于yt-dlp的视频音频下载器，粘贴链接即可下载多站视频，选arm64版，适合保存真人成人视频。
+- **下载（Releases）：https://github.com/JunkFood02/Seal/releases**
+- Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
+
+### YTDLnis
+用途：功能更全的yt-dlp下载器，支持上千网站和清晰度选择，选arm64版，适合批量保存真人视频。
+- **下载（Releases）：https://github.com/deniscerri/ytdlnis/releases**
+- Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
+
+### JableDownloader
+用途：Jable真人视频播放下载工具，可在线观看并保存视频，老项目接口可能不稳定，下载前先确认能用。
+- **下载（项目页）：https://github.com/ryan-shen/jable-downloader**
+- Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
