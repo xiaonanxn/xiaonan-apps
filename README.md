@@ -36,3 +36,23 @@ App store for discovering and installing open-source apps from GitHub / Codeberg
 
 ### Porn_Fetch
 - 仓库：https://github.com/EchterAlsFake/Porn_Fetch
+
+### MISSPipe
+用途：日本、欧美真人内容聚合。
+- 仓库：https://codeberg.org/Kdroidwin/MISSPipe
+
+### MissAV Client
+用途：MissAV 客户端。
+- 仓库：https://github.com/jur10n/missav_client
+
+### JAV Browser
+用途：日本真人内容浏览器。
+- 仓库：https://github.com/fekilooo/javbrowser
+
+### WizeStream 插件
+用途：WizeStream 无审查插件合集。
+- 仓库：https://github.com/wizdom13/WizeStream-Uncensored-Plugins
+
+### StashFlow
+用途：成人视频库管理。
+- 仓库：https://github.com/Alchemist-Aloha/StashFlow
