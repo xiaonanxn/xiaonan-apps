@@ -146,3 +146,32 @@ App store for discovering and installing open-source apps from GitHub / Codeberg
 用途：Jable真人视频播放下载工具，可在线观看并保存视频，老项目接口可能不稳定，下载前先确认能用。
 - **下载（项目页）：https://github.com/ryan-shen/jable-downloader**
 - Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
+
+## B站分享的开源软件
+
+以下为在哔哩哔哩（B站）上看到分享后收录的开源软件，链接均指向项目官方 GitHub Releases 下载页，本仓库不托管、不镜像安装包，请按自己的设备架构选择对应版本下载。
+
+### MusicFree
+用途：一款插件化的开源音乐播放器，本身不内置曲库，而是通过导入不同的音源插件来搜索和播放歌曲，从而把多个平台的音乐汇集到一个应用里统一管理。它支持歌单创建与导入、歌词显示、本地音乐播放、倍速与定时关闭等常用功能，界面也可以自定义主题，适合不想在多个音乐应用之间来回切换、希望自己掌控音源和歌单的人；使用前需要先按项目说明导入可用的插件，插件失效时更换插件即可。
+- **下载（Releases）：https://github.com/maotoumao/MusicFree/releases**
+- Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
+
+### Simple Live
+用途：一款简洁的开源直播聚合应用，把哔哩哔哩、斗鱼、虎牙、抖音等多个直播平台的内容汇集到同一个应用里，可以在一个地方浏览热门直播、搜索主播、关注喜欢的房间并观看弹幕，省去逐个打开各平台应用、忍受开屏广告和繁杂推荐的麻烦。它界面干净、体积小巧，支持清晰度切换和后台播放等实用功能，适合经常看游戏、赛事或日常直播，又只想要一个纯粹看直播工具的人。
+- **下载（Releases）：https://github.com/xiaoyaocz/dart_simple_live/releases**
+- Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
+
+### SD Maid SE
+用途：经典安卓清理工具 SD Maid 的开源继任版本，专注于帮你找出并删除系统和应用留下的垃圾文件、空文件夹、卸载残留、重复文件与大文件，还能查看应用占用、控制自启动和管理存储空间，让手机存储保持整洁。它没有广告、不搞花哨的加速噱头，清理前会列出具体项目供你确认，适合存储空间紧张、装卸应用频繁，又希望用一款透明可信的开源工具定期打扫手机的人。
+- **下载（Releases）：https://github.com/d4rken-org/sdmaid-se/releases**
+- Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
+
+### FlashDim
+用途：一款现代化的开源手电筒应用，利用安卓 13 起系统提供的多级闪光灯亮度接口，让支持调光的手机可以像调屏幕亮度一样逐级调节手电筒明暗，夜里找东西不再被最强光晃眼，也更省电。它还提供不同亮度的快捷按钮、SOS 求救闪烁、摩尔斯电码闪烁、间隔闪烁模式和快捷设置磁贴，并可同时按音量键开关手电筒；应用无广告、不联网，采用 Material You 设计，适合想要更精细、更顺手手电筒体验的人。
+- **下载（Releases）：https://github.com/cyb3rko/flashdim/releases**
+- Ace5：优先下载 arm64-v8a / arm64 文件；只有 universal 通用包时下载通用包。
+
+### Remote Control
+用途：一款开源、免账号的跨平台远程桌面与终端控制工具，支持 Windows、macOS、Linux 桌面端互控，也能用安卓、iOS 和鸿蒙手机平板控制电脑，主打低延迟与高画质，最高可达 4K 144 帧，并支持多标签会话、多屏与虚拟屏、隐私遮屏、双向文件传输、剪贴板同步和手柄支持。它既可以局域网直连，也能通过 EasyTier 组网或自建中转实现跨网连接，还提供命令行与 AI Agent 控制能力，适合需要远程办公、远程维护电脑或串流游戏，又不想注册账号、被商业远程软件限速收费的人；升级时注意各端版本尽量同步。
+- **下载（Releases）：https://github.com/Peteroooooooo/remote-control/releases**
+- Ace5：安卓端下载 remote-control.apk；电脑端按 Windows / macOS / Linux 及芯片架构选择对应安装包。
